@@ -1,0 +1,7 @@
+[global]
+# match tests with the invariant_ prefix
+function = "(check|invariant)_"
+loop = 40
+solver-timeout-assertion = 60000
+solver-timeout-branching = 60000
+contract = "HalmosTest"
