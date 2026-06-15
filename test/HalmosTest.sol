@@ -23,8 +23,6 @@ contract HalmosTest is SymTest, Test {
 
     function check_KeyValueList_add_3(uint256 idx, uint256 key, uint256 value) public {
         uint256 _size = 3;
-        vm.assume(key < _MAX_KEY);
-        vm.assume(value < _MAX_VALUE);
         vm.assume(idx < _size);
 
         //@follow-up it err `NotConcreteError` for doing the dynamic array, 
@@ -56,7 +54,6 @@ contract HalmosTest is SymTest, Test {
         
         for (uint i = 0; i < _size; i++) {
             uint256 key = svm.createUint256('element');
-            vm.assume(key < _MAX_KEY);
             list.add(i, key, 0);
         }
 
@@ -75,7 +72,6 @@ contract HalmosTest is SymTest, Test {
         
         for (uint i = 0; i < _size; i++) {
             uint256 key = svm.createUint256('element');
-            vm.assume(key < _MAX_KEY);
             list.add(i, key, 0);
         }
 
