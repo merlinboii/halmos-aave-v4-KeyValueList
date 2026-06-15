@@ -7,12 +7,6 @@ import "../src/KeyValueList.sol";
 
 contract HalmosTest is SymTest, Test {
     using KeyValueList for KeyValueList.List;
-
-    uint256 internal constant _KEY_BITS = 32;
-    uint256 internal constant _VALUE_BITS = 224;
-    uint256 internal constant _MAX_KEY = (1 << _KEY_BITS) - 1;
-    uint256 internal constant _MAX_VALUE = (1 << _VALUE_BITS) - 1;
-    uint256 internal constant _KEY_SHIFT = 256 - _KEY_BITS;
     
     function check_KeyValueList_init_3() public {
         uint256 _size = 3;
